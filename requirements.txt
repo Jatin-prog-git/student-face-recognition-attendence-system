@@ -1,0 +1,14 @@
+opencv-python
+opencv-contrib-python
+numpy
+
+
+
+run commands 
+1.src/capture_faces.py
+--enter name of person
+2.src/train_model.py
+
+3. src/recognize.py
+
+enjoyeeeeeeeeeeeeeeeeeeeeeee.....
