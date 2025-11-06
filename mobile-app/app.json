@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "StudentAttendanceApp",
+    "slug": "student-attendance-app",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.yourname.studentattendance"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "edd3e52e-2bae-4444-9b92-29d0ea014580"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourname.studentattendance",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
